@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="172" viewBox="0 0 348 172" role="img" aria-label="Wanqiq7 Top Languages by public repository">
+<title>Wanqiq7 Top Languages by public repository</title>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Liberation Sans,sans-serif" style="--ink:#C9D8E8">
+<rect x=".5" y=".5" width="347" height="171" rx="12" fill="#111C2B" stroke="#2C4259" />
+<text x="25" y="35" font-size="18" font-weight="600" fill="#A2C9F1">Top Languages</text>
+<text x="25" y="58" font-size="12" font-weight="400" fill="var(--ink)">Primary language by public repository</text>
+<rect x="25.00" y="76" width="161.67" height="8" fill="#A2C9F1" />
+<circle cx="30" cy="107" r="4.5" fill="#A2C9F1" />
+<text x="40" y="111" font-size="12" font-weight="400" fill="var(--ink)">C  55.6%</text>
+<rect x="186.67" y="76" width="129.33" height="8" fill="#5B8AB8" />
+<circle cx="181" cy="107" r="4.5" fill="#5B8AB8" />
+<text x="191" y="111" font-size="12" font-weight="400" fill="var(--ink)">C++  44.4%</text>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="738" height="120" viewBox="0 0 738 120" role="img" aria-label="Wanqiq7/SMC_LESO · Hardware-independent C++ gimbal control with disturbance estimation and benchmarks.">
+<title>Wanqiq7/SMC_LESO · Hardware-independent C++ gimbal control with disturbance estimation and benchmarks.</title>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Liberation Sans,sans-serif" style="--ink:#C9D8E8">
+<rect x=".5" y=".5" width="737" height="119" rx="12" fill="#111C2B" stroke="#2C4259" />
+<path transform="translate(24 22)" fill="#A2C9F1" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75H5a2 2 0 0 1-3-1.75V2.5ZM4.5 1.5a1 1 0 0 0-1 1V10A2.7 2.7 0 0 1 5 9.5h7.5v-8Zm0 9.5a1 1 0 1 0 0 2h8v-2Z" />
+<text x="49" y="36" font-size="18" font-weight="600" fill="#A2C9F1">Wanqiq7/SMC_LESO</text>
+<text x="25" y="62" font-size="13" font-weight="400" fill="var(--ink)">Hardware-independent C++ gimbal control with disturbance estimation and benchmarks.</text>
+<text x="25" y="100" font-size="12" font-weight="400" fill="var(--ink)">C++</text>
+<text x="137" y="100" font-size="12" font-weight="400" fill="var(--ink)">★ 0</text>
+<text x="227" y="100" font-size="12" font-weight="400" fill="var(--ink)">0 forks</text>
+</g>
+</svg>
