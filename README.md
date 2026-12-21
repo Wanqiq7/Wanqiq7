@@ -21,11 +21,9 @@ Third-year undergraduate at [Guilin University of Electronic Technology (GUET)](
 ### Recent Updates
 
 <!-- UPDATES:START -->
-
 - <samp>2026-12-21</samp> · <a href="https://github.com/Wanqiq7/Mujoco_Sentry/commit/39bb2a22b6bb586454b87f16d012c841657995f6843ae528d424c44a52035959">Integrate MC02 firmware, URDF sensor transforms and RMUC navigation</a> · <samp>Mujoco_Sentry</samp>
 - <samp>2026-12-21</samp> · <a href="https://github.com/GUET-PLDX/ROS2_LIBXR/commit/74bd3173460464ca54812e0637a4a6b405820ec6">Publish timestamped small gimbal joints from MC02 feedback</a> · <samp>ROS2_LIBXR</samp>
 - <samp>2026-12-05</samp> · <a href="https://github.com/Wanqiq7/SMC_LESO/commit/7da890ec23e71e1cdd5a78da034475cb15b3fa69f38299a5c1124a99268c89c5">Replace unsupported GitHub math macros and fix emphasis</a> · <samp>SMC_LESO</samp>
-
 <!-- UPDATES:END -->
 
 ---
