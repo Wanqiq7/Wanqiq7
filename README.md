@@ -30,5 +30,5 @@ Third-year undergraduate at [Guilin University of Electronic Technology (GUET)](
 
 ### Elsewhere & Contact
 
-- **Find me** · [GitHub @Wanqiq7](https://github.com/Wanqiq7)
+- **Find me** · [weianqiforever@gmail.com](mailto:weianqiforever@gmail.com) · [X @Thecrane14](https://x.com/Thecrane14)
 - **Toolbox** · C / C++ · Embedded systems · ROS 2 · MuJoCo · CMake
