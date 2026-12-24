@@ -21,7 +21,7 @@ Third-year undergraduate at [Guilin University of Electronic Technology (GUET)](
 ### Recent Updates
 
 <!-- UPDATES:START -->
-- <samp>2026-12-22</samp> · <a href="https://github.com/Wanqiq7/Mujoco_Sentry/commit/8b2972f13d9b64ae4a7f55c193ebb4f658a0338a7247fe7880418f08c44fd0ee">Coordinate tunnel folding with firmware and model local chassis contacts</a> · <samp>Mujoco_Sentry</samp>
+- <samp>2026-12-24</samp> · <a href="https://github.com/Wanqiq7/Mujoco_Sentry/commit/c16220fa099672cd3f4a15bbed4b8b7324ce08ce115ae19204c662b40bb4b586">Add RMUC 2027 field assets, conversion tools and navigation support</a> · <samp>Mujoco_Sentry</samp>
 - <samp>2026-12-21</samp> · <a href="https://github.com/GUET-PLDX/ROS2_LIBXR/commit/74bd3173460464ca54812e0637a4a6b405820ec6">Publish timestamped small gimbal joints from MC02 feedback</a> · <samp>ROS2_LIBXR</samp>
 - <samp>2026-12-05</samp> · <a href="https://github.com/Wanqiq7/SMC_LESO/commit/7da890ec23e71e1cdd5a78da034475cb15b3fa69f38299a5c1124a99268c89c5">Replace unsupported GitHub math macros and fix emphasis</a> · <samp>SMC_LESO</samp>
 <!-- UPDATES:END -->
